@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const tabela = document.querySelector("#tabela tbody");
+    const dados = JSON.parse(localStorage.getItem('dados')) || [];
+
+    if (dados.length === 0) {
+        tabela.innerHTML = "<tr><td colspan='3'>Nenhum produto no estoque.</td></tr>";
+        return;
+    }
+
+    dados.forEach(produto => {
+        const linha = document.createElement("tr");
+        linha.innerHTML = `
+            <td>${produto.nome}</td>
+            <td>${produto.quantidade}</td>
+            <td>R$ ${produto.preco}</td>
+        `;
+        tabela.appendChild(linha);
+    });
+});
+</script>
+
+
+
+
+<body>
+
+    <header>
+        <h1>Ar Condicionado</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Modelos de Ar</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Entre em contato</a></li>
+            </ul>
+        </nav>
+    </header>
+ <main>
+    <h2> Produtos Disponiveis</h2>
+    <table id="tabela">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Quantidade</th>
+                <th>Preço</th>
+                
+            </tr>
+        </thead>
+        <tbody>&nbsp;</tbody>
+    </table>
+ </main>
+ <footer>
+    <p>&copy; Trabalho - Web Basico - Ar Condicionado.</p>
+ </footer>   
+ <script src="./admin/script.js"></script>
+</body>
+</html>

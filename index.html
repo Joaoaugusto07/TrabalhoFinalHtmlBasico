@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ar Condicionado - Modelos</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Nomes - João Augusto RGM: 8842496021 - Danilo de Souza RGM: 41713940 - Afonso Henrique Custodio RGM: 44016441 - Carlos Henrique Bucenko - RGM: 41645031 -->
+</head>
+<body>
+    <header>
+        <h1>Ar Condicionado</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Modelos de Ar</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="contato.html">Entre em contato</a></li>
+                <li class="login1"><a href="#login" id="btnLogin">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="hiwall" class="modelo">
+            <h2>Modelo Hiwall</h2>
+            <div class="grid-container">
+                <img src="/img/hiwall.jpeg" alt="Ar Condicionado Hiwall">
+                <div>
+                    <p>O modelo Hiwall é o mais comum em residências e pequenos escritórios.</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Capacidade (BTU)</th>
+                                <th>Indicação de Uso</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>9.000 / 12.000</td>
+                                <td>Quartos</td>
+                            </tr>
+                            <tr>
+                                <td>18.000 / 24.000</td>
+                                <td>Salas</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="piso-teto" class="modelo">
+            <h2>Modelo Piso Teto</h2>
+            <div class="flex-container">
+                <img src="/img/pisoTeto.jpeg" alt="Ar Condicionado Piso Teto">
+                <div>
+                    <p>O modelo Piso Teto é ideal para ambientes grandes, com necessidade de alta potência e ampla circulação de ar.</p>
+                    <ul>
+                        <li>Alta potência</li>
+                        <li>Instalação versátil</li>
+                        <li>Ideal para locais com muita rotação de pessoas como: lojas, restaurantes, etc</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="cassete" class="modelo">
+            <h2>Modelo Cassete</h2>
+            <div class="grid-container">
+                <img src="./img/cassete.jpeg" alt="Ar Condicionado Cassete">
+                <div>
+                    <p>O modelo Cassete é embutido no teto e distribui o ar de forma uniforme. Muito usado em ambientes comerciais.</p>
+                    <p><strong>Vantagens:</strong></p>
+                    <ol>
+                        <li>Design discreto</li>
+                        <li>Distribuição 360° do ar</li>
+                        <li>Alta eficiência</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+    </main>
+    <dialog id="login">
+        <form>
+            <h2>Login</h2>
+                <label for="email"> E-mail:</label>
+                <input type="text" name="email" id="email"><br>
+                <label for="senha"> Senha: </label>
+                <input type="password" name="senha" id="senha"><br>
+                <button type="button" id="btnFechar">Sair</button>
+                <button type="submit">Entrar</button>
+        </form>
+    </dialog>
+
+    <footer>
+        <p>&copy; Trabalho - Web Basico - Ar Condicionado.</p>
+    </footer>
+    <script src="./login.js"></script>
+</body>
+</html>
