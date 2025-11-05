@@ -151,7 +151,7 @@ input, select, textarea {
 }
 
 button {
-    background-color: #007bff;
+    background-color: #005f73;
     color: #fff;
     border: none;
     border-radius: 5px;
@@ -162,8 +162,8 @@ button {
 
 button:hover { background-color: #0056b3; }
 
-button[type="button"]{ background-color: #f5b049; }
-button[type="button"]:hover{ background-color: #ac7727; }
+button[type="button"]{ background-color: #380505; }
+button[type="button"]:hover{ background-color: #000000; }
 
 dialog button{ margin-top: 20px;}
 
